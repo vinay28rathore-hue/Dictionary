@@ -1,0 +1,10 @@
+body { background-color: #f0f2f5; font-family: sans-serif; display: flex; justify-content: center; padding-top: 50px; }
+.container { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 10px 20px rgba(0,0,0,0.1); width: 90%; max-width: 400px; }
+.search-box { display: flex; gap: 10px; margin-bottom: 20px; }
+input { flex: 1; padding: 10px; border: 1px solid #ddd; border-radius: 5px; }
+button { padding: 10px 15px; background: #5f63b8; color: white; border: none; border-radius: 5px; cursor: pointer; }
+.word-header { display: flex; justify-content: space-between; align-items: center; margin-top: 20px; }
+.details { display: flex; gap: 15px; color: #777; font-size: 14px; margin-bottom: 10px; }
+.word-meaning { line-height: 1.6; color: #333; }
+.word-example { font-style: italic; color: #555; border-left: 3px solid #5f63b8; padding-left: 10px; margin-top: 10px; }
+.error { color: #d9534f; text-align: center; margin-top: 20px; }
